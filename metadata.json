@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Complaint Management System",
+  "description": "Python-backed Hostel Complaint Management System implementing student complaint submission, admin assignment, maintenance staff tracking, reports, and student feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

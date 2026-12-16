@@ -1,0 +1,2 @@
+# Hostel Complaint Management System — Python 3.11+ Standard Library Only
+# Zero third-party pip packages required (uses sqlite3, hashlib.scrypt, hmac, http.server).
